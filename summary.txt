@@ -1,0 +1,9 @@
+1. Loaded the csv file using Pandas
+2. Explore the dataset using (head(), shape(), columns(), dtypes())
+3. Identified the missing values 
+4. Filled the missing values also I Created quatity column
+5. Filtered row based on conditions
+6. Selected Required columns
+7. Remove duplicates
+8. Create a new column (total_amount = inital_price * quantity)
+9. Save cleaned dataset as Cleaned_backpacks.csv
